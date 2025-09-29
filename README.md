@@ -28,7 +28,7 @@ cnn_vs_fully_connected.ipynb   # Educational notebook comparing CNNs and FCNNs
 ---
 
 ## 🎯 Educational Context
-Developed as a **deep learning assignment**, this project helps students understand:
+Developed as a **deep learning assignment**, this project aims to understand:
 - Why CNNs generally outperform FCNNs on image data  
 - How architectural choices impact parameter count and training dynamics  
 - The role of visualization in comparing models  
